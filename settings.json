@@ -1,0 +1,14 @@
+{
+  "window": {
+    "x": 836,
+    "y": 106,
+    "start_minimized": false,
+    "always_on_top": true,
+    "snap_to_edges": true,
+    "snap_threshold": 20
+  },
+  "update_interval_ms": 1000,
+  "show_cpu_cores": true,
+  "show_network_speed": true,
+  "color_thresholds": true
+}

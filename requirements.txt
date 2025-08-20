@@ -1,0 +1,13 @@
+asgiref==3.8.1
+Django==5.1.4
+GPUtil==1.4.0
+image==1.5.33
+nvidia-ml-py==12.575.51
+packaging==24.2
+pillow==11.0.0
+psutil==7.0.0
+pynvml==12.0.0
+pytesseract==0.3.13
+six==1.17.0
+sqlparse==0.5.3
+tzdata==2024.2
